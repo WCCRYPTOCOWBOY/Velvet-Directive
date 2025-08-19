@@ -1,0 +1,20 @@
+{
+  "name": "Agent Island Mirage",
+  "image": "ipfs://<IMAGE_CID>",
+  "mediaType": "image/png",
+  "description": "She rides the waves like rumors—calm on the surface, storm underneath. With a hibiscus in her hair and secrets buried beneath the sand, Agent Island Mirage was trained in the lost rituals of coastal illusion. Locals say her surfboard is lined with encrypted microfilm, and her Tiki totem? A quantum relay disguised as beach decor. When the sun sets, she vanishes like a mirage—only footprints and rumors left behind.",
+  "files": [
+    {
+      "src": "ipfs://<IMAGE_CID>",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributes": [
+    { "trait_type": "Agent Codename", "value": "Island Mirage" },
+    { "trait_type": "Series", "value": "The Velvet Directive" },
+    { "trait_type": "Visual Style", "value": "Hanna-Barbera retro sunset" },
+    { "trait_type": "Theme", "value": "Polynesian / Vintage Tiki" },
+    { "trait_type": "Rarity Tier", "value": "Legendary" },
+    { "trait_type": "Symbol", "value": "🌺🕶️🌊" }
+  ]
+}

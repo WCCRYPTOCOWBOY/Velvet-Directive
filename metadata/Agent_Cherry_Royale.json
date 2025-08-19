@@ -1,0 +1,20 @@
+{
+  "name": "Cherry Royale",
+  "image": "ipfs://<IMAGE_CID>",
+  "mediaType": "image/png",
+  "description": "Elite agent of the Velvet Directive’s European Circuit. Known for disguises, Vespa tailwork, and intel swaps in plain sight.",
+  "files": [
+    {
+      "src": "ipfs://<IMAGE_CID>",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributes": [
+    { "trait_type": "Agent Codename", "value": "Cherry Royale" },
+    { "trait_type": "Division", "value": "Velvet Directive – European Circuit" },
+    { "trait_type": "Specialty", "value": "Disguises & Vespa Tailing" },
+    { "trait_type": "Locale", "value": "Carnaby to Camden" },
+    { "trait_type": "Gear", "value": "Union Jack Jacket, Clutch, Lipstick Mic" },
+    { "trait_type": "Quote", "value": "She doesn’t need to run. The world chases her." }
+  ]
+}

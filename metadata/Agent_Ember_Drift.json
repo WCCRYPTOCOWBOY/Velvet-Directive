@@ -1,0 +1,19 @@
+{
+  "name": "Ember Drift",
+  "image": "ipfs://<IMAGE_CID>",
+  "mediaType": "image/png",
+  "description": "She doesn’t walk into a room—she seeps in. Like smoke curling beneath a doorframe, Ember Drift arrives unnoticed, settles deep, and shifts everything around her. Raised among the fire-lit rituals of Kaua‘i’s forgotten coast, she learned early how to use warmth as camouflage, and silence as strategy.\n\nA master of mood manipulation, Ember doesn’t seduce—she calibrates. Lighting, scent, rhythm, voice—every detail fine-tuned to cloud perception and plant precision. Her lounge isn’t a hideout. It’s a pressure chamber disguised as paradise. One drink in, and your loyalties melt like wax.\n\nShe speaks rarely, moves slowly, and always leaves behind the feeling that something’s changed—even if you can’t name what.\n\nSome say she was trained by Pele herself. Others believe she *is* the ember left when the fire dies. But one thing is certain: if you’ve met her, the mission already happened.",
+  "files": [
+    {
+      "src": "ipfs://<IMAGE_CID>",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributes": [
+    { "trait_type": "Agent Codename", "value": "Ember Drift" },
+    { "trait_type": "Affiliation", "value": "The Velvet Directive" },
+    { "trait_type": "Origin", "value": "Kaua‘i, Hawai‘i" },
+    { "trait_type": "Specialty", "value": "Atmospheric Disruption & Emotional Misdirection" },
+    { "trait_type": "Quote", "value": "The softest flame leaves the deepest burn." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "La Rosa Negra",
+  "image": "ipfs://<IMAGE_CID>",
+  "mediaType": "image/png",
+  "description": "Code name: La Rosa Negra\n\nShe steps into the arena like a storm cloaked in silk. They cheer, they swoon, but no one truly knows where her loyalty flows—only that every rose she leaves behind marks a mission complete. She doesn’t just fight battles; she finishes stories.\n\nFavorite quote: \"The petals distract. The thorns decide.\"",
+  "files": [
+    {
+      "src": "ipfs://<IMAGE_CID>",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributes": [
+    { "trait_type": "Agent Codename", "value": "La Rosa Negra" },
+    { "trait_type": "Specialty", "value": "Espionage & Seduction" },
+    { "trait_type": "Origin", "value": "Andalusia" },
+    { "trait_type": "Signature", "value": "Black Matador Suit + Crimson Rose" }
+  ]
+}

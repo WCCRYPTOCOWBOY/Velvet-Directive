@@ -1,0 +1,20 @@
+{
+  "name": "Midnight Jubilee",
+  "image": "ipfs://<IMAGE_CID>",
+  "mediaType": "image/png",
+  "description": "They say the party never ends in New Orleans, but when the music fades and the shadows rise — that’s when she begins. Midnight Jubilee moves like jazz: smooth, unpredictable, and unforgettable.",
+  "files": [
+    {
+      "src": "ipfs://<IMAGE_CID>",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributes": [
+    { "trait_type": "Agent Codename", "value": "Midnight Jubilee" },
+    { "trait_type": "Faction", "value": "The Velvet Directive" },
+    { "trait_type": "Region", "value": "New Orleans, Louisiana" },
+    { "trait_type": "Specialty", "value": "Disguise, Seduction, Arcane Signal Tracking" },
+    { "trait_type": "Quote", "value": "By the time you hear the music stop, I’ve already left the room." },
+    { "trait_type": "Drop Date", "value": "2025-07-26" }
+  ]
+}
